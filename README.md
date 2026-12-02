@@ -700,9 +700,9 @@ Design notes:
 
 Two of the dashboard charts carry most of the story, so they are reproduced here.
 
-![Monthly revenue by month, 2017 to 2018](docs/charts/monthly_revenue.svg)
+![Monthly revenue by month, 2017 to 2018](docs/charts/monthly_revenue.png)
 
-![Top ten categories by merchandise revenue](docs/charts/category_revenue.svg)
+![Top ten categories by merchandise revenue](docs/charts/category_revenue.png)
 
 Rebuild it with:
 
