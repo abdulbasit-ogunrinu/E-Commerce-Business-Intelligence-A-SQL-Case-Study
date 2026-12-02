@@ -1,0 +1,7 @@
+delay_bucket,orders,reviewed_orders,review_coverage_pct,avg_review_score,low_score_orders,pct_1_2_star,pct_5_star,avg_delivery_days,avg_delay_days
+1. 15+ days early,29349,29349,100.0,4.31,2733,9.3,64.1,9.8,-20.8
+2. on time (early to 0),59032,59032,100.0,4.27,5639,9.6,61.3,11.4,-9.0
+3. 1-7 days late,4479,4479,100.0,3.16,1645,36.7,32.7,23.3,2.9
+4. 8-15 days late,1961,1961,100.0,1.73,1543,78.7,7.5,33.9,10.4
+5. 15+ days late,1382,1382,100.0,1.72,1085,78.5,7.1,54.6,29.9
+6. not delivered,1707,1707,100.0,1.81,1294,75.8,9.4,,

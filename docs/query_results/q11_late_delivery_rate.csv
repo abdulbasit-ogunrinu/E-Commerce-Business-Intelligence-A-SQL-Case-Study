@@ -1,0 +1,4 @@
+segment,delivered_orders,late_orders,late_pct,avg_delivery_days,avg_promised_days,avg_vs_promise_days,avg_days_late
+1. all delivered orders,96204,7823,8.13,12.5,23.6,-11.1,9.5
+2. purchased in 2017,43426,2878,6.63,13.0,24.7,-11.7,10.7
+2. purchased in 2018,52778,4945,9.37,12.1,22.8,-10.7,8.9

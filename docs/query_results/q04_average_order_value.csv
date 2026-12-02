@@ -1,0 +1,2 @@
+orders,total_revenue,avg_order_value,median_order_value,avg_items_per_order,pct_single_item_orders,freight_pct_of_revenue,avg_payment_minus_order
+97910,15683706.74,160.18,105.28,1.14,90.1,14.2,0.04

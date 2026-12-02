@@ -1,0 +1,2 @@
+order_records,unique_customers,orders_per_customer,order_reuse_pct,max_orders_one_customer,min_orders_one_customer,avg_orders_per_customer,customers_with_5plus_orders
+97910,94707,1.034,3.27,16,1,1.034,19

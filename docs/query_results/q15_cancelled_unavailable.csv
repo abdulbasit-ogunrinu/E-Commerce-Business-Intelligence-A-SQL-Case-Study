@@ -1,0 +1,10 @@
+order_status,orders,pct_of_orders,item_revenue,freight_revenue,total_revenue,pct_of_total_value,revenue_treatment
+canceled + unavailable (combined),1182,1.2,92183.1,10313.73,102496.83,0.65,excluded
+delivered,96211,97.09,13181027.13,2192092.88,15373120.01,97.38,included
+shipped,1097,1.11,149599.99,26057.64,175657.63,1.11,included
+unavailable,602,0.61,0.0,0.0,0.0,0.0,excluded
+canceled,580,0.59,92183.1,10313.73,102496.83,0.65,excluded
+processing,299,0.3,60077.22,8904.27,68981.49,0.44,included
+invoiced,296,0.3,58615.74,7090.79,65706.53,0.42,included
+created,5,0.01,0.0,0.0,0.0,0.0,included
+approved,2,0.0,209.6,31.48,241.08,0.0,included

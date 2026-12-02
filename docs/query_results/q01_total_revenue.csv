@@ -1,0 +1,5 @@
+period_scope,orders,valid_orders,item_revenue,freight_revenue,total_revenue,avg_order_value,pct_of_period_revenue,freight_pct_of_revenue
+0. pre-window 2016-09..2016-12,329,296,44726.06,6927.77,51653.83,174.51,0.33,13.41
+1. analysis window 2017-01..2018-08,99092,97910,13449529.68,2234177.06,15683706.74,160.18,99.67,14.25
+2. post-window 2018-09..2018-10,20,1,145.0,21.46,166.46,166.46,0.0,12.89
+3. all data in extract,99441,98207,13494400.74,2241126.29,15735527.03,160.23,100.0,14.24

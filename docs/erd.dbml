@@ -1,0 +1,106 @@
+// ============================================================================
+//  Olist E-Commerce Business Intelligence - Entity Relationship Diagram
+//  Open at https://dbdiagram.io  (paste this file) or keep as source of truth.
+//  Mirrors sql/01_schema.sql exactly.
+// ============================================================================
+
+Table geolocation {
+  zip_code_prefix varchar [pk, note: '5-digit Brazilian postal prefix (aggregated from ~1M raw rows)']
+  latitude   float
+  longitude  float
+  city       varchar
+  state      varchar
+}
+
+Table categories {
+  category_name         varchar [pk, note: 'Portuguese category name, as delivered by Olist']
+  category_name_english varchar [not null]
+}
+
+Table customers {
+  customer_id        varchar [pk, note: 'Order-scoped key issued by Olist - NOT a person key']
+  customer_unique_id varchar [not null, note: 'Person-level key: all retention analysis uses this']
+  zip_code_prefix    varchar
+  city               varchar
+  state              varchar
+}
+
+Table sellers {
+  seller_id       varchar [pk]
+  zip_code_prefix varchar
+  city            varchar
+  state           varchar
+}
+
+Table products {
+  product_id         varchar [pk]
+  category_name      varchar [note: 'NULL in source -> mapped to "unknown"']
+  name_length        int
+  description_length int
+  photos_qty         int
+  weight_g           int
+  length_cm          int
+  height_cm          int
+  width_cm           int
+}
+
+Table orders {
+  order_id              varchar [pk]
+  customer_id           varchar [not null]
+  order_status          varchar [not null, note: 'delivered | shipped | canceled | unavailable | invoiced | processing | created | approved']
+  purchase_ts           varchar [not null, note: 'ISO-8601 YYYY-MM-DD HH:MM:SS']
+  approved_ts           varchar
+  delivered_carrier_ts  varchar
+  delivered_customer_ts varchar
+  estimated_delivery_ts varchar
+}
+
+Table order_items {
+  order_id          varchar [not null]
+  order_item_id     int     [not null]
+  product_id        varchar [not null]
+  seller_id         varchar [not null]
+  shipping_limit_ts varchar
+  price             real    [not null]
+  freight_value     real    [not null]
+
+  indexes {
+    (order_id, order_item_id) [pk]
+  }
+}
+
+Table payments {
+  order_id             varchar [not null]
+  payment_sequential   int     [not null]
+  payment_type         varchar [not null, note: 'credit_card | boleto | voucher | debit_card | not_defined']
+  payment_installments int
+  payment_value        real    [not null]
+
+  indexes {
+    (order_id, payment_sequential) [pk]
+  }
+}
+
+Table reviews {
+  review_pk          int     [pk, note: 'Surrogate key: review_id is not unique in the source']
+  review_id          varchar [not null]
+  order_id           varchar [not null]
+  review_score       int     [not null, note: '1..5']
+  comment_title      varchar
+  comment_message    varchar
+  review_creation_ts varchar
+  review_answer_ts   varchar
+}
+
+// ---------------------------------------------------------------------------
+// Relationships
+// ---------------------------------------------------------------------------
+Ref: customers.zip_code_prefix > geolocation.zip_code_prefix
+Ref: sellers.zip_code_prefix   > geolocation.zip_code_prefix
+Ref: products.category_name    > categories.category_name
+Ref: orders.customer_id        > customers.customer_id
+Ref: order_items.order_id      > orders.order_id
+Ref: order_items.product_id    > products.product_id
+Ref: order_items.seller_id     > sellers.seller_id
+Ref: payments.order_id         > orders.order_id
+Ref: reviews.order_id          > orders.order_id

@@ -1,0 +1,2 @@
+customers,repeat_customers,repeat_rate_pct,one_time_customers,one_time_rate_pct,repeat_within_90_days,repeat_within_90d_pct,revenue_from_repeat_pct,avg_revenue_per_repeat_customer,avg_revenue_per_one_time_customer
+94707,2875,3.04,91832,96.96,1710,1.81,5.65,308.27,161.14

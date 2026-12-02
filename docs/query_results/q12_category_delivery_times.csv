@@ -1,0 +1,16 @@
+slowest_rank,category,delivered_orders,items,avg_delivery_days,avg_promised_days,avg_vs_promise_days,late_orders,late_pct
+1,office_furniture,1248,1662,20.8,31.9,-11.1,114,9.13
+2,christmas_supplies,125,150,15.7,27.1,-11.3,12,9.6
+3,fashion_shoes,234,256,15.5,29.5,-14.1,15,6.41
+4,home_appliances_2,227,231,13.9,25.7,-11.8,16,7.05
+5,furniture_living_room,414,495,13.8,24.9,-11.1,35,8.45
+6,fashion_underwear_beach,117,127,13.7,23.9,-10.2,15,12.82
+6,garden_tools,3443,4263,13.7,25.0,-11.2,274,7.96
+8,computers,177,199,13.5,24.4,-10.9,13,7.34
+8,consoles_games,1011,1082,13.5,24.4,-10.9,83,8.21
+8,home_confort,392,429,13.5,22.6,-9.1,41,10.46
+11,audio,346,360,13.3,22.6,-9.3,45,13.01
+12,computers_accessories,6517,7631,13.2,24.9,-11.7,502,7.7
+12,home_construction,483,596,13.2,24.1,-10.9,39,8.07
+14,musical_instruments,611,651,13.0,23.8,-10.8,54,8.84
+15,electronics,2516,2728,12.9,23.3,-10.4,247,9.82

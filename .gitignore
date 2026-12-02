@@ -1,0 +1,19 @@
+# raw dataset files (~140 MB) - re-create with scripts/01_download_data.py
+data/raw/
+
+# built database - re-create with scripts/02_build_database.py
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# generated dashboard - re-create with scripts/03_run_queries.py + scripts/04_build_dashboard.py
+reports/dashboard.html
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# github pages workflow staging
+_site/

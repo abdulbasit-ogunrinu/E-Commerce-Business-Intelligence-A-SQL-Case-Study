@@ -1,0 +1,8 @@
+segment,customers,pct_of_customers,revenue,pct_of_revenue,avg_orders,avg_revenue_per_customer,avg_recency_days,avg_monetary_score,avg_review_score
+Lapsing one-time,55732,58.85,8958115.49,57.12,1.0,160.74,228.0,2.98,4.04
+Dormant one-time,26859,28.36,4365079.69,27.83,1.0,162.52,481.0,2.93,4.16
+New / one-time (last 90 days),9241,9.76,1474240.25,9.4,1.0,159.53,72.0,2.94,4.28
+Lapsing repeat,1833,1.94,568457.72,3.62,2.11,310.12,224.0,4.29,4.12
+Dormant repeat,728,0.77,217147.24,1.38,2.09,298.28,469.0,4.17,4.12
+Active twice-buyer,279,0.29,78280.66,0.5,2.0,280.58,73.0,4.25,4.3
+Active repeat (3+ orders),35,0.04,22385.69,0.14,3.69,639.59,69.0,4.74,4.5
