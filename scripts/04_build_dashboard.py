@@ -6,6 +6,9 @@ JavaScript or external fonts. Every figure is read from
 `docs/query_results/*.csv`, so the page cannot drift from the SQL that
 produced it.
 
+It also writes `index.html` at the repository root, with the same content and
+site-root-relative links, so GitHub Pages always serves the latest dashboard.
+
 Page structure:
 
     masthead + headline ledger
@@ -29,6 +32,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "docs" / "query_results"
 OUT = ROOT / "reports" / "dashboard.html"
+SITE_OUT = ROOT / "index.html"
 
 # --- palette ---------------------------------------------------------------
 INK = "#1e1d1a"
@@ -1425,6 +1429,13 @@ def main() -> int:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(doc, encoding="utf-8")
     print(f"Wrote {OUT} ({len(doc) / 1024:,.1f} KB)")
+
+    site_doc = (
+        doc.replace('href="../sql/', 'href="sql/')
+           .replace('href="../README.md"', 'href="README.md"')
+    )
+    SITE_OUT.write_text(site_doc, encoding="utf-8")
+    print(f"Wrote {SITE_OUT} ({len(site_doc) / 1024:,.1f} KB)")
     return 0
 
 
